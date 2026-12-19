@@ -1,0 +1,26 @@
+{
+  "name": "miracle-j-studios",
+  "version": "1.0.0",
+  "description": "Official personal, academic, and creative website of Miracle Jerome, featuring interdisciplinary research, scholarly publications, professional accomplishments, writing, and creative development projects.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirxclej/mirxclej.github.io.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mirxclej/mirxclej.github.io/issues"
+  },
+  "homepage": "https://github.com/mirxclej/mirxclej.github.io#readme",
+  "dependencies": {
+    "astro": "^7.5.1"
+  },
+  "private": true
+}

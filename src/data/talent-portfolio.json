@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "title": "Fashion and portraits · 3 photographs",
+      "items": [
+        {
+          "src": "/media/talent/gallery-1-01.webp",
+          "alt": "Independent portfolio photograph 1"
+        },
+        {
+          "src": "/media/talent/gallery-1-02.webp",
+          "alt": "Independent portfolio photograph 2"
+        },
+        {
+          "src": "/media/talent/gallery-1-03.webp",
+          "alt": "Performance archive photograph 3"
+        }
+      ]
+    },
+    {
+      "title": "Natural light and street style · 13 photographs",
+      "items": [
+        {
+          "src": "/media/talent/gallery-2-01.webp",
+          "alt": "Independent portfolio photograph 1"
+        },
+        {
+          "src": "/media/talent/gallery-2-02.webp",
+          "alt": "Independent portfolio photograph 2"
+        },
+        {
+          "src": "/media/talent/gallery-2-03.webp",
+          "alt": "Camera collection photograph 3"
+        },
+        {
+          "src": "/media/talent/gallery-2-04.webp",
+          "alt": "Camera collection photograph 4"
+        },
+        {
+          "src": "/media/talent/gallery-2-05.webp",
+          "alt": "Camera collection photograph 5"
+        },
+        {
+          "src": "/media/talent/gallery-2-06.webp",
+          "alt": "Camera collection photograph 6"
+        },
+        {
+          "src": "/media/talent/gallery-2-07.webp",
+          "alt": "Camera collection photograph 7"
+        },
+        {
+          "src": "/media/talent/gallery-2-08.webp",
+          "alt": "Camera collection photograph 8"
+        },
+        {
+          "src": "/media/talent/gallery-2-09.webp",
+          "alt": "Camera collection photograph 9"
+        },
+        {
+          "src": "/media/talent/gallery-2-10.webp",
+          "alt": "Camera collection photograph 10"
+        },
+        {
+          "src": "/media/talent/gallery-2-11.webp",
+          "alt": "Camera collection photograph 11"
+        },
+        {
+          "src": "/media/talent/gallery-2-12.webp",
+          "alt": "Camera collection photograph 12"
+        },
+        {
+          "src": "/media/talent/gallery-2-13.webp",
+          "alt": "Camera collection photograph 13"
+        }
+      ]
+    },
+    {
+      "title": "Dance and performance · 22 photographs",
+      "items": [
+        {
+          "src": "/media/talent/gallery-3-01.webp",
+          "alt": "Independent portfolio photograph 1"
+        },
+        {
+          "src": "/media/talent/gallery-3-02.webp",
+          "alt": "Independent portfolio photograph 2"
+        },
+        {
+          "src": "/media/talent/gallery-3-03.webp",
+          "alt": "Performance archive photograph 3"
+        },
+        {
+          "src": "/media/talent/gallery-3-04.webp",
+          "alt": "Performance archive photograph 4"
+        },
+        {
+          "src": "/media/talent/gallery-3-05.webp",
+          "alt": "Performance archive photograph 5"
+        },
+        {
+          "src": "/media/talent/gallery-3-06.webp",
+          "alt": "Performance archive photograph 6"
+        },
+        {
+          "src": "/media/talent/gallery-3-07.webp",
+          "alt": "Performance archive photograph 7"
+        },
+        {
+          "src": "/media/talent/gallery-3-08.webp",
+          "alt": "Performance archive photograph 8"
+        },
+        {
+          "src": "/media/talent/gallery-3-09.webp",
+          "alt": "Performance archive photograph 9"
+        },
+        {
+          "src": "/media/talent/gallery-3-10.webp",
+          "alt": "Performance archive photograph 10"
+        },
+        {
+          "src": "/media/talent/gallery-3-11.webp",
+          "alt": "Performance archive photograph 11"
+        },
+        {
+          "src": "/media/talent/gallery-3-12.webp",
+          "alt": "Performance archive photograph 12"
+        },
+        {
+          "src": "/media/talent/gallery-3-13.webp",
+          "alt": "Performance archive photograph 13"
+        },
+        {
+          "src": "/media/talent/gallery-3-14.webp",
+          "alt": "Performance archive photograph 14"
+        },
+        {
+          "src": "/media/talent/gallery-3-15.webp",
+          "alt": "Performance archive photograph 15"
+        },
+        {
+          "src": "/media/talent/gallery-3-16.webp",
+          "alt": "Performance archive photograph 16"
+        },
+        {
+          "src": "/media/talent/gallery-3-17.webp",
+          "alt": "Performance archive photograph 17"
+        },
+        {
+          "src": "/media/talent/gallery-3-18.webp",
+          "alt": "Performance archive photograph 18"
+        },
+        {
+          "src": "/media/talent/gallery-3-19.webp",
+          "alt": "Performance archive photograph 19"
+        },
+        {
+          "src": "/media/talent/gallery-3-20.webp",
+          "alt": "Performance archive photograph 20"
+        },
+        {
+          "src": "/media/talent/gallery-3-21.webp",
+          "alt": "Performance archive photograph 21"
+        },
+        {
+          "src": "/media/talent/gallery-3-22.webp",
+          "alt": "Performance archive photograph 22"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "src": "/media/talent/performance-01.mp4",
+      "title": "Performance Reel"
+    },
+    {
+      "src": "/media/talent/performance-02.mp4",
+      "title": "2024 Dance Archive · 02"
+    },
+    {
+      "src": "/media/talent/performance-03.mp4",
+      "title": "2024 Dance Archive · 03"
+    },
+    {
+      "src": "/media/talent/performance-04.mp4",
+      "title": "2024 Dance Archive · 05"
+    },
+    {
+      "src": "/media/talent/performance-05.mp4",
+      "title": "2024 Dance Archive · 06"
+    },
+    {
+      "src": "/media/talent/performance-06.mp4",
+      "title": "2024 Dance Archive · 07"
+    },
+    {
+      "src": "/media/talent/performance-07.mp4",
+      "title": "2024 Dance Archive · 08"
+    },
+    {
+      "src": "/media/talent/performance-08.mp4",
+      "title": "2024 Dance Archive · 09"
+    }
+  ],
+  "credits": [
+    {
+      "title": "Black Mania",
+      "text": "First Captain & Lead Choreographer. Original routines for ensembles of more than ten dancers; styling, rehearsals and competition logistics.",
+      "date": "2023–2025"
+    },
+    {
+      "title": "Shake the Ground",
+      "text": "First-place-winning choreography in consecutive years.",
+      "date": "2024 / 2025"
+    },
+    {
+      "title": "Doo-Dah",
+      "text": "Second-place team finish.",
+      "date": "2024"
+    },
+    {
+      "title": "Live performance",
+      "text": "Let's Link, Multicultural Festival and two Tormenta FC women's soccer halftime appearances (year approximate for soccer).",
+      "date": "2024"
+    },
+    {
+      "title": "Dance production",
+      "text": "Directed dancers, designed formations and coordinated outfits for an independent dance video.",
+      "date": "2024"
+    },
+    {
+      "title": "Mako Girls",
+      "text": "Featured majorette dancer in Ain't Thinking About You.",
+      "date": "2023"
+    },
+    {
+      "title": "Miss Cedar Grove",
+      "text": "Fifth place; vocal performance of Hear Me Out.",
+      "date": "2023"
+    },
+    {
+      "title": "Barbizon Atlanta",
+      "text": "Modeling, acting, cold reading and commercial performance.",
+      "date": "Training"
+    },
+    {
+      "title": "Dance repertoire",
+      "date": "Technique",
+      "text": "Instructional: hip-hop, majorette, jazz, contemporary, freestyle and K-pop choreography. Intermediate: ballet and lyrical."
+    }
+  ]
+}

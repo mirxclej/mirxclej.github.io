@@ -1,0 +1,17 @@
+---
+import '../styles/studio.css';
+const { title = 'Miracle Jerome | Miracle J Studios', description = 'The personal website of Miracle Jerome, researcher, writer, performer and creative developer.', home = false } = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="theme-color" content="#faf7f5" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+{home && <script type="application/ld+json" is:inline set:html={JSON.stringify({"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Miracle Jerome","alternateName":"Mira","description":"Interdisciplinary researcher, writer, performer and creative developer","sameAs":["https://orcid.org/0009-0001-6873-1665","https://github.com/mirxclej"]}})} />}
+</head>
+<body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="Miracle J Studios home"><span class="brand-mark" aria-hidden="true">MJ<span>✦</span></span><span><span class="brand-name">Miracle Jerome</span><span class="brand-sub">MIRACLE J STUDIOS</span></span></a><nav aria-label="Main navigation"><a href="/about/" aria-current={path.startsWith("/about/") ? "page" : undefined}>About</a><a href="/research/" aria-current={path.startsWith("/research/") ? "page" : undefined}>Research</a><a href="/advocacy/" aria-current={path.startsWith("/advocacy/") ? "page" : undefined}>Advocacy</a><a href="/writing/" aria-current={path.startsWith("/writing/") ? "page" : undefined}>Writing</a><a href="/creative/" aria-current={path.startsWith("/creative/") ? "page" : undefined}>Creative World</a><a href="/profiles/" aria-current={path.startsWith("/profiles/") ? "page" : undefined}>Directory</a></nav></div></header><main id="main" tabindex="-1"><slot /></main><footer class="footer"><div class="wrap footer-inner"><div><div class="footer-name">Miracle Jerome</div><p>A little corner of the internet, from me to you.</p></div><div class="footer-links"><a href="/profiles/">Digital directory</a><a href="https://orcid.org/0009-0001-6873-1665" rel="me">ORCID</a><a href="/about/">About</a></div><small>© 2026 Miracle Jerome · Miracle J Studios</small></div></footer></body></html>
